@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350afe3271578ed48a08960c96057ba3, type: 3}
+  m_Name: Portrait_Aria_Setting
+  m_EditorClassIdentifier: ProjectFindMonsterGirl::ProjectFindMonsterGirl.PortraitSetting
+  <localPosition>k__BackingField: {x: -345, y: -100}
+  <size>k__BackingField: {x: 642.4, y: 871.2}
+  <spriteSettings>k__BackingField:
+  - <uuid>k__BackingField: Portrait_Aria_Afraid
+    <sprite>k__BackingField: {fileID: 21300000, guid: 664624d1a33cd504e9f7be5a9e433f96, type: 3}
+  - <uuid>k__BackingField: Portrait_Aria_Happy
+    <sprite>k__BackingField: {fileID: 21300000, guid: 1e1c841766ec5a94e8288f951b8f16da, type: 3}
+  - <uuid>k__BackingField: Portrait_Aria_Normal
+    <sprite>k__BackingField: {fileID: 21300000, guid: f643c9284f609fb4e9525657c53bbed8, type: 3}
+  - <uuid>k__BackingField: Portrait_Aria_Sad
+    <sprite>k__BackingField: {fileID: 21300000, guid: 7eac67170711e2c43847201b087002f5, type: 3}
+  - <uuid>k__BackingField: Portrait_Aria_Shy
+    <sprite>k__BackingField: {fileID: 21300000, guid: a1b75578e0415974f9a8c148a82a591e, type: 3}

@@ -1,0 +1,14 @@
+﻿<Solution>
+  <Project Path="UniTask.csproj" />
+  <Project Path="ProjectFindMonsterGirl.csproj" />
+  <Project Path="UniTask.Linq.csproj" />
+  <Project Path="IngameDebugConsole.Runtime.csproj" />
+  <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="UniTask.Addressables.csproj" />
+  <Project Path="UniTask.TextMeshPro.csproj" />
+  <Project Path="IngameDebugConsole.Editor.csproj" />
+  <Project Path="ProjectFindMonsterGirlUnitTest.csproj" />
+  <Project Path="GeneralCommon.csproj" />
+  <Project Path="UniTask.DOTween.csproj" />
+  <Project Path="UniTask.Editor.csproj" />
+</Solution>

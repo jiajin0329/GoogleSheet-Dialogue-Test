@@ -1,0 +1,755 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c51711ef134f6c247a0965db5159b69d, type: 3}
+  m_Name: DialogueData
+  m_EditorClassIdentifier: ProjectFindMonsterGirl::ProjectFindMonsterGirl.DialogueData
+  _portraitSettings:
+  - {fileID: 11400000, guid: dcd6a1f49ea2e564ab9f92b758b7a457, type: 2}
+  - {fileID: 11400000, guid: 830ac3532e30bcc4d82a7494700be042, type: 2}
+  _loadGoogleSheetDatasOnGameStart: 1
+  _url: https://opensheet.elk.sh/1D8msHgwWitHeio_Ile4AFxMOoRGMjj_DiXho21mYGao/1
+  _googleSheetDatas:
+  - _uuid: Visitor_02_Serina_Visitor
+    _type: ShowBackGround
+    _arg1: Outside_BG
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Test02_Normal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u60A8\u597D\uFF0C\u9818\u4E3B\u5927\u4EBA\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u53EB \u8CFD\u8389\u5A1C\uFF0C\u662F\u500B\u56DB\u8655\u5954\u6CE2\u7684\u5C0F\u5546\u4EBA\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: "Test02_\u58DE\u7B11"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u5982\u679C\u60A8\u9858\u610F\u8B93\u6211\u7559\u4E00\u665A\uFF0C\u6211\u53EF\u4EE5\u5949\u4E0A\u4E9B\u5C0F\u5C0F\u7684\u79AE\u7269\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u6536\u7559"
+    _arg2: Visitor_02_Serina_TakeIn
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u62D2\u7D55"
+    _arg2: Visitor_02_Serina_Reject
+    _arg3: 
+  - _uuid: Visitor_02_Serina_TakeIn
+    _type: Say
+    _arg1: "\u300C\u6211\u76F8\u4FE1\u9019\u7B46\u8CB7\u8CE3\uFF0C\u60A8\u6703\u559C\u6B61\u7684\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_02_Serina_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CallGameMethod
+    _arg1: TakeInVisitor
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_02_Serina_Reject
+    _type: SetUuid
+    _arg1: Visitor_02_Serina_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CallGameMethod
+    _arg1: RejectVisitor
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_02_Serina_Selection
+    _type: HideBackGround
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: IfHasTag
+    _arg1: reveal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: "Test02_\u58DE\u7B11_Monster"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u9818\u4E3B\u5927\u4EBA\uFF0C\u627E\u6211\u4EC0\u9EBC\u4E8B\u5462?\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u5C0D\u8A71"
+    _arg2: Visitor_02_Serina_Dialogue
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u96E2\u958B"
+    _arg2: CloseUI
+    _arg3: 
+  - _uuid: 
+    _type: Else
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Test02_Normal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u90A3\u9EBC\uFF0C\u9019\u6B21\u7684\u4EA4\u6613\u7531\u60A8\u4F86\u958B\u50F9\u5427\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: "Test02_\u58DE\u7B11"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u60A8\u60F3\u5F9E\u6211\u8EAB\u4E0A\u7372\u53D6\u751A\u9EBC\u6A23\u7684\u5546\u54C1\u5462\uFF1F\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u4F60\u70BA\u4F55\u4F86\u5230\u6B64\u5730\u884C\u5546\uFF1F"
+    _arg2: Visitor_02_Serina_Dialogue
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u4F60\u4E0D\u662F\u4EBA\u985E\u5427\u3002"
+    _arg2: Visitor_02_Serina_ImprisonSelection
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection3
+    _arg1: "\u96E2\u958B"
+    _arg2: CloseUI
+    _arg3: 
+  - _uuid: 
+    _type: EndIf
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_02_Serina_Dialogue
+    _type: IfHasTag
+    _arg1: reveal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: "Test02_\u58DE\u7B11_Monster"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u9818\u4E3B\u5927\u4EBA\uFF0C\u60A8\u6BD4\u6211\u66F4\u5371\u96AA\u5462\uFF0C\u660E\u77E5\u9053\u6211\u4E0D\u662F\u4EBA\u985E\uFF0C\u537B\u9084\u9858\u610F\u8B93\u6211\u7559\u4E0B\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u5011\u9B54\u7269\u5A18\u53EA\u662F\u6BD4\u8F03\u4EBA\u985E\uFF0C\u66F4\u5728\u65BC\u5FE0\u5BE6\u81EA\u5DF1\u5167\u5FC3\u7684\u617E\u671B\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Else
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: "Test02_\u7121\u5948"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u9818\u4E3B\u5927\u4EBA\uFF0C\u4E16\u754C\u7206\u767C\u9B54\u7D20\u6C59\u67D3\u5F8C\uFF0C\u4EBA\u5FC3\u60DF\u5371\u3002\u5916\u982D\u7684\u6751\u838A\u9818\u5730\u95DC\u8D77\u9580\u4F86\uFF0C\u5B88\u885B\u770B\u898B\u964C\u751F\u4EBA\u5C31\u62D4\u5200\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u800C\u6211\uFF0C\u4E0D\u904E\u662F\u500B\u5B64\u8EAB\u505A\u8CB7\u8CE3\u7684\u5546\u4EBA\u7F77\u4E86\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: EndIf
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_02_Serina_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_02_Serina_ImprisonSelection
+    _type: AddTag
+    _arg1: reveal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: "Test02_\u58DE\u7B11_Monster"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u5C45\u7136\u88AB\u60A8\u767C\u73FE\u4E86\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u90A3\u60A8\u6253\u7B97\u5C0D\u5C0F\u5973\u5B50\u600E\u9EBC\u8FA6\u5462\uFF1F\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u76E3\u7981\uFF01"
+    _arg2: Visitor_02_Serina_Imprison
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u4E0D\u6253\u7B97\u505A\u4EC0\u9EBC\u3002"
+    _arg2: Visitor_02_Serina_Stay
+    _arg3: 
+  - _uuid: Visitor_02_Serina_Imprison
+    _type: CallCharacterMethod
+    _arg1: Imprison
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_02_Serina_Stay
+    _type: SetDialogueImage
+    _arg1: "Test02_\u58DE\u7B11_Monster"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u771F\u7684\uFF1F\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u60A8\u9084\u771F\u7684\u602A\u4EBA\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_02_Serina_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Visitor
+    _type: ShowBackGround
+    _arg1: Outside_BG
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Normal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u4F60\u597D\uFF0C\u9818\u4E3B\u5927\u4EBA\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u53EB\u4E9E\u8389\u4E9E\uFF0C\u662F\u4E00\u540D\u9152\u9928\u4F8D\u5973\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u8207\u5BB6\u4EBA\u5206\u6563\uFF0C\u60F3\u554F\u9818\u4E3B\u5927\u4EBA\u80FD\u5426\u8B93\u6211\u501F\u4F4F\u4F11\u606F\u5E7E\u665A\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u6536\u7559"
+    _arg2: Visitor_03_Aria_TakeIn
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u62D2\u7D55"
+    _arg2: Visitor_03_Aria_Reject
+    _arg3: 
+  - _uuid: Visitor_03_Aria_TakeIn
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u6703\u8A18\u4F4F\u9818\u4E3B\u5927\u4EBA\u9019\u4EFD\u6069\u60C5\u7684\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_03_Aria_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CallGameMethod
+    _arg1: TakeInVisitor
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Reject
+    _type: SetUuid
+    _arg1: Visitor_03_Aria_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CallGameMethod
+    _arg1: RejectVisitor
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Selection
+    _type: HideBackGround
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Normal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: IfHasTag
+    _arg1: sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ExecuteDialogue
+    _arg1: 'Visitor_03_Aria_Sad_Selection '
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ElseIfHasTag
+    _arg1: happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ExecuteDialogue
+    _arg1: Visitor_03_Aria_Happy_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Else
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u600E\u9EBC\u4E86\uFF1F\u9818\u4E3B\u5927\u4EBA\uFF1F\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u62B1\u6B49\uFF0C\u6211\u73FE\u5728\u6C92\u6709\u9152\u8DDF\u7F8E\u98DF\u80FD\u5920\u56DE\u994B\u9818\u4E3B\u5927\u4EBA\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u300C\u4E9E\u8389\u4E9E\u4E4B\u524D\u90FD\u904E\u600E\u6A23\u7684\u751F\u6D3B\u300D"
+    _arg2: Visitor_03_Aria_Dialogue
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u300C\u4F60\u4E0D\u662F\u4EBA\u985E\u3002\u300D"
+    _arg2: Visitor_03_Aria_Afraid_Selection
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection3
+    _arg1: "\u96E2\u958B"
+    _arg2: CloseUI
+    _arg3: 
+  - _uuid: 
+    _type: EndIf
+    _arg1: ' '
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Dialogue
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Normal
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u5F9E\u5C0F\u5230\u5927\u8DDF\u96A8\u8457\u9152\u9928\u4E3B\u4EBA\u4E00\u8D77\u7D93\u71DF\u9152\u9928\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u9047\u5230\u5404\u7A2E\u5F62\u5F62\u8272\u8272\u7684\u4EBA\uFF0C\u6EFF\u6709\u8DA3\u7684\u54E6\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u5225\u770B\u6211\u5916\u8868\u9019\u6A23\uFF0C\u6211\u5DF2\u7D93\u662F26\u6B72\u4E86\u5537\uFF01\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u5DF2\u7D93\u662F\u6210\u719F\u7684\u5927\u4EBA\u4E86\uFF01\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u4E0D\u904E\u5982\u679C\u9818\u4E3B\u5927\u4EBA\u60F3\u8DDF\u59D0\u59D0\u6211\u6492\u5B0C\u4E00\u4E0B\u7684\u4E5F\u662F\u53EF\u4EE5\u7684\u54E6\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u300C\u59D0\u59D0\u300D"
+    _arg2: Visitor_03_Aria_Clingy
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u300C\u751F\u6D3B\u4E0A\u4E0D\u6703\u6709\u751A\u9EBC\u554F\u984C\u55CE?\u300D"
+    _arg2: Visitor_03_Aria_Question
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Question
+    _type: AddTag
+    _arg1: happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: RemoveTag
+    _arg1: sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6703\u9047\u5230\u5BA2\u4EBA\u5C0D\u6211\u8EAB\u6750\u8ABF\u4F83\u5462...\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u518D\u8AAA\u4E00\u6B21\uFF01\u6211\u5DF2\u7D9326\u6B72\u4E86\uFF01\u662F\u6210\u719F\u7684\u5927\u4EBA\u4E86\uFF01\uFF01\uFF01\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6BCF\u6B21\u53BB\u63A1\u8CB7\u90FD\u6703\u88AB\u7576\u6210\u8FF7\u8DEF\u7684\u5C0F\u5973\u5B69\uFF0C\u9084\u6709\u4EBA\u554F\u6211\u8981\u4E0D\u8981\u5E36\u53BB\u627E\u5ABD\u5ABD\uFF01\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u53EF\u60E1\uFF01\u4ED6\u5011\u592A\u6C92\u79AE\u8C8C\u4E86\uFF01\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u300C\u59D0\u59D0\u300D"
+    _arg2: Visitor_03_Aria_Clingy
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u300C\u679C\u7136\u9084\u662F\u50CF\u5C0F\u5B69\u5B50\u3002\u300D"
+    _arg2: Visitor_03_Aria_Mad_Selection
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Mad_Selection
+    _type: AddTag
+    _arg1: sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: RemoveTag
+    _arg1: happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u3001\u6211\u624D\u4E0D\u662F\u5C0F\u5B69\u5B50\uFF01\uFF01\uFF01\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6211\u5DF2\u7D93\u662F\u6210\u719F\u7684\u2014\u2014\u5927\uFF01\u4EBA\uFF01\u4E86\uFF01\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u6BCF\u5929\u90FD\u8981\u7167\u9867\u559D\u9189\u7684\u5BA2\u4EBA\u3001\u642C\u9152\u6876\u3001\u8655\u7406\u60E1\u610F\u642D\u8A15\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u751A\u81F3\u6703\u6709\u5BA2\u4EBA\u5C0D\u8457\u6211\u8AAA\u5ABD\u5ABD\u5462\uFF01\u5225\u628A\u6211\u7576\u5C0F\u5B69\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u300C\u62B1\u6B49\uFF0C\u9019\u53EA\u662F\u958B\u73A9\u7B11\u3002\u300D"
+    _arg2: 'Visitor_03_Aria_Soothe '
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u300C\u96E2\u958B\u3002\u300D"
+    _arg2: CloseUI
+    _arg3: 
+  - _uuid: 'Visitor_03_Aria_Sad_Selection '
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u9818\u4E3B\u5927\u4EBA...\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u300C\u62B1\u6B49\uFF0C\u4E4B\u524D\u662F\u958B\u73A9\u7B11\u3002\u300D"
+    _arg2: 'Visitor_03_Aria_Soothe '
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u300C\u4F60\u4E0D\u662F\u4EBA\u985E\u3002\u300D"
+    _arg2: Visitor_03_Aria_Afraid_Selection
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection3
+    _arg1: "\u96E2\u958B"
+    _arg2: CloseUI
+    _arg3: 
+  - _uuid: 'Visitor_03_Aria_Soothe '
+    _type: RemoveTag
+    _arg1: sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u771F\u662F\u7684\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u4E0D\u80FD\u518D\u9019\u6A23\u505A\u4E86\u54E6\uFF01\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_03_Aria_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Afraid_Selection
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Afraid
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: AddTag
+    _arg1: sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: RemoveTag
+    _arg1: happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u4E0D\u662F\u7684\uFF01\u6211\u771F\u7684\u662F\u4EBA\u985E\uFF01\u300D "
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u76E3\u7981"
+    _arg2: Visitor_03_Aria_Imprison
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u96E2\u958B"
+    _arg2: CloseUI
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_03_Aria_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Imprison
+    _type: CallCharacterMethod
+    _arg1: Imprison
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Happy_Selection
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: AddTag
+    _arg1: happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: RemoveTag
+    _arg1: sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u53C8\u60F3\u8DDF\u59CA\u59CA\u6492\u5B0C\u4E86\u55CE\uFF1F\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection1
+    _arg1: "\u300C\u4E9E\u8389\u4E9E\u4E4B\u524D\u90FD\u904E\u600E\u6A23\u7684\u751F\u6D3B\u300D"
+    _arg2: Visitor_03_Aria_Dialogue
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection2
+    _arg1: "\u300C\u4F60\u4E0D\u662F\u4EBA\u985E\u3002\u300D"
+    _arg2: Visitor_03_Aria_Afraid_Selection
+    _arg3: 
+  - _uuid: 
+    _type: ShowSelection3
+    _arg1: "\u96E2\u958B"
+    _arg2: CloseUI
+    _arg3: 
+  - _uuid: Visitor_03_Aria_Clingy
+    _type: AddTag
+    _arg1: happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: RemoveTag
+    _arg1: sad
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetDialogueImage
+    _arg1: Portrait_Aria_Happy
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u5230\u5E95\u8AB0\u624D\u662F\u5C0F\u5B69\u554A\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: Say
+    _arg1: "\u300C\u53EF\u4EE5\u5927\u65B9\u8DDF\u6211\u6492\u5B0C\u54E6\u3002\u300D"
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_03_Aria_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 
+  - _uuid: 'Visitor_03_Aria_Stay '
+    _type: CallCharacterMethod
+    _arg1: Stay
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: SetUuid
+    _arg1: Visitor_03_Aria_Selection
+    _arg2: 
+    _arg3: 
+  - _uuid: 
+    _type: CloseUI
+    _arg1: 
+    _arg2: 
+    _arg3: 

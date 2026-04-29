@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18267af5ef4a0de4aadeb35df82c8cf0, type: 3}
+  m_Name: Visitor_02_Serina_Setting
+  m_EditorClassIdentifier: ProjectFindMonsterGirl::ProjectFindMonsterGirl.CharacterSetting
+  <uuid>k__BackingField: Visitor_02_Serina
+  <type>k__BackingField: 1
+  <prefab>k__BackingField: {fileID: 5602440710310989028, guid: 3ff075fccb8562b488c2ba7158e27d59, type: 3}
+  <startDialogueUuid>k__BackingField: Visitor_02_Serina_Visitor
+  <moveSetting>k__BackingField: {fileID: 11400000, guid: 64a46bab2e4f8064ebd714012720fadb, type: 2}
+  <normalRuntimeAnimatorController>k__BackingField: {fileID: 22100000, guid: 86fc9c3a6b4f8134fb5b350db9efb481, type: 2}
+  <monsterGirlRuntimeAnimatorController>k__BackingField: {fileID: 22100000, guid: 49d37e41089426049811396f981a9ea9, type: 2}

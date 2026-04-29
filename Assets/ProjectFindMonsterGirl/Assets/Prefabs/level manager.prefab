@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3494955242554088886
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6411419566426951545}
+  - component: {fileID: 6228683652390122322}
+  m_Layer: 0
+  m_Name: level manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6411419566426951545
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3494955242554088886}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6228683652390122322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3494955242554088886}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d62469ed8aa3ce4eaf6ebb4d0407940, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ProjectFindMonsterGirl::ProjectFindMonsterGirl.GameManager
+  _features:
+    <characterFactory>k__BackingField:
+      <normalCharacterSettings>k__BackingField:
+      - {fileID: 11400000, guid: 84ccbefa4fb591b419389688d683a546, type: 2}
+      - {fileID: 11400000, guid: 72f7ffe7a46443b4cb2dc69210d0ad9f, type: 2}
+      <monsterGirlCharacterSettings>k__BackingField:
+      - {fileID: 11400000, guid: df62c8c53c312d646b578c263e76c348, type: 2}
+      _moveZone:
+      - {x: -3.5, y: -1.9}
+      - {x: 3.5, y: -1.15}
+    _visitingModel:
+      <setting>k__BackingField: {fileID: 11400000, guid: 7c44bce8ca8c3b64b983a449d6f23055, type: 2}
+    _visitingView:
+      _knockDoorSprite: {fileID: 0}
+      _knockDoorAudioSource: {fileID: 0}
+      _openDoorAudioSource: {fileID: 0}
+      _closeAudioSource: {fileID: 0}
+    _inputModel:
+      interactState: 0
+      _inputActionAsset: {fileID: -944628639613478452, guid: d23651b957ebcc548ade95569edade7f, type: 3}
+    _dialogueSystemModel:
+      _datas: {fileID: 11400000, guid: e5550ca0298e17446aa5394da4a80456, type: 2}
+      _backGroundSetter: {fileID: 0}
+    _dialogueSystemView:
+      _ui: {fileID: 0}
+      _contentText: {fileID: 0}
+      _dialogueImage: {fileID: 0}
+      <button1>k__BackingField: {fileID: 0}
+      <button2>k__BackingField: {fileID: 0}
+      <CloseButton>k__BackingField: {fileID: 0}
+    <cinemachineCameraHelper>k__BackingField:
+      _cinemachineCamera: {fileID: 0}
+    <hdecoFx>k__BackingField:
+      <globalLight2D>k__BackingField: {fileID: 0}
+      <_noLitSpriteMaterial>k__BackingField: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+    _staminaModel:
+      _startStamina: 2
+    _staminaView:
+      _staminaPoint: {fileID: 0}
+      _space: 125
+      _noStaminaNotification: {fileID: 0}
+  _reStartButton: {fileID: 0}

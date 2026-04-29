@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350afe3271578ed48a08960c96057ba3, type: 3}
+  m_Name: Portrait_Serina_Setting
+  m_EditorClassIdentifier: ProjectFindMonsterGirl::ProjectFindMonsterGirl.PortraitSetting
+  <localPosition>k__BackingField: {x: -496, y: -326}
+  <size>k__BackingField: {x: 1754, y: 2048}
+  <spriteSettings>k__BackingField:
+  - <uuid>k__BackingField: Test02_Normal
+    <sprite>k__BackingField: {fileID: 21300000, guid: f0240cbd4e278974d8170b30bb33554f, type: 3}
+  - <uuid>k__BackingField: "Test02_\u58DE\u7B11"
+    <sprite>k__BackingField: {fileID: 21300000, guid: 99ee4e4072a86d44482f8112dd8fb844, type: 3}
+  - <uuid>k__BackingField: "Test02_\u7121\u5948"
+    <sprite>k__BackingField: {fileID: 21300000, guid: d4a57a2845bc18141bba9f8170d5fc84, type: 3}
+  - <uuid>k__BackingField: "Test02_\u58DE\u7B11_Monster"
+    <sprite>k__BackingField: {fileID: 21300000, guid: 2059616f920dc794789b9b04d4f35fd9, type: 3}
+  - <uuid>k__BackingField: "Test02_\u81C9\u7D05\u58DE\u7B11_Monster"
+    <sprite>k__BackingField: {fileID: 21300000, guid: 063f235581640c242b30d374a15584d6, type: 3}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Visitor_02_Serina
+  m_Controller: {fileID: 9100000, guid: 60d1838e8354e794fa218e5358f9b4b5, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 1703f2203af18a44fb13b5156526c39a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: dd04b87e94e195443a20df2fd74fd342, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 73ebdb15db572a245b51ee46bbe75ecc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: cc475510c17cb614fb11c7643215d29c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4dc31f225fc7f0c4bb9a8cdcbf935bac, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5da9740b161353648865a9dba3463749, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1cf3fca26b4cf4a4c91b60af0b1d2ed9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6f199055512096741a0e0ad23c9a8bef, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6cdb01abc71dcfa4baa0e30a7963dbbb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 484b83b7151c98047abb02873498bdb2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 83f7a2e3741a6e24080f1490167f4003, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d1326e30184cdca4d9bc0a3666cdf037, type: 2}
